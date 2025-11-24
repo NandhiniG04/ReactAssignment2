@@ -1,0 +1,124 @@
+body {
+  background-color: #1a2a4f;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+.container {
+  width: 95%;
+  margin: auto;
+  padding-top: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #ffdbb6;
+  margin-bottom: 15px;
+}
+
+.search {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 15px;
+  background: #f7a5a5;
+  color: #1a2a4f;
+  font-size: 16px;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+  height: 80vh;
+}
+
+.user-list,
+.posts {
+  width: 50%;
+  background: #fff2ef;
+  padding: 20px;
+  border-radius: 10px;
+  color: #1a2a4f;
+  overflow-y: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.user-list h2,
+.posts h2 {
+  margin-top: 0;
+  text-align: center;
+  color: #1a2a4f;
+  border-bottom: 2px solid #f7a5a5;
+  padding-bottom: 8px;
+}
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  background: #ffdbb6;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+}
+
+.user-card:hover {
+  background: #f7a5a5;
+  color: white;
+  transform: scale(1.02);
+}
+
+.post-card {
+  background: #ffdbb6;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+}
+
+.post-card:hover {
+  transform: scale(1.02);
+  background: #f7a5a5;
+  color: white;
+}
+
+.fav-btn {
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.fav-btn.active {
+  color: gold;
+  transform: scale(1.2);
+}
+
+.error {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+}
+
+.loader {
+  border: 5px solid white;
+  border-top: 5px solid #f7a5a5;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: auto;
+}
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
